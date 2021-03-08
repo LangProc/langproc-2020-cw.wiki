@@ -1,4 +1,4 @@
-**Description:** Wiki containing all questions lost on Teams to avoid repetitions in TA sessions
+**Description:** Wiki compiling all questions lost on Teams to avoid repetitions in TA sessions (feel free to contribute)
 
 ---
 **Example**:
