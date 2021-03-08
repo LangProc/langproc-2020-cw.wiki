@@ -1,0 +1,28 @@
+**Description:** Wiki containing all questions lost on Teams to avoid repetitions in TA sessions
+
+---
+**Example**:
+
+**Q** _Some question_<br>
+**A** _Some answer_
+
+---
+
+**Q** Will we need to support initialiser lists such as int `x[] = {0,1};` to declare an int array with 2 members<br>
+**A** You will need commas when initialising arrays. You can also assume that the length of the array will always be given in the square brackets
+
+---
+
+**Q** Will we be tested on the `extern` and `static` keywords? What about global variables?<br>
+**A** `Globals` could be tested, `extern` and `static` will definitely not be tested. 
+
+---
+
+**Q** What's up with casting?<br>
+**A** Both implicit and explicit casting are not tested
+
+---
+
+**Q** Are `chars` `signed` or `unsigned` by default? Will we be tested on `unsigned char` and `signed char`?<br>
+**A** The `char` keyword by itself is implementation specific. You won't have to do any comparative operations on the chars though. `unsigned char` and `signed char` will not be tested.
+
