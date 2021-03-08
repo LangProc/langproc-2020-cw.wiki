@@ -26,3 +26,7 @@
 **Q** Are `chars` `signed` or `unsigned` by default? Will we be tested on `unsigned char` and `signed char`?<br>
 **A** The `char` keyword by itself is implementation specific. You won't have to do any comparative operations on the chars though. `unsigned char` and `signed char` will not be tested.
 
+---
+
+**Q** Do we have to implement function pointers?<br>
+**A** No, function pointers will not be tested. 
