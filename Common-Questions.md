@@ -14,7 +14,7 @@
 ---
 
 **Q** Will we be tested on the `extern` and `static` keywords? What about global variables?<br>
-**A** `Globals` could be tested, `extern` and `static` will definitely not be tested. 
+**A** Globals could be tested, `extern` and `static` will definitely not be tested. 
 
 ---
 
