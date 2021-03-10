@@ -35,3 +35,8 @@
 
 **Q** Do we need to implement the ternary operator (cond ? A : B)?<br>
 **A** Yes you could be tested on it.
+
+---
+
+**Q** Do I need to use an IR / how do I implement one?<br>
+**A** An IR is useful when you have multiple backends or frontends to avoid writing different AST generations or traversals. For example, if you are compiling from C to MIPS and X86, you can create an IR from your C AST and then traverse your IR in a "interpreter" fashion to create your assembly (where each node is primitive enough and has a generateMIPS() and a generateX86() function).
