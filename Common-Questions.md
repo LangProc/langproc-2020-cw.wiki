@@ -29,4 +29,10 @@
 ---
 
 **Q** Do we have to implement function pointers?<br>
-**A** No, function pointers will not be tested. 
+**A** No, function pointers will not be tested.
+
+---
+**Example**:
+
+**Q** Do we need to implement the ternary operator (cond ? A : B)?
+**A** Yes you could be tested on it.
