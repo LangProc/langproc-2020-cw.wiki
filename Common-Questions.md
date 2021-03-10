@@ -32,7 +32,6 @@
 **A** No, function pointers will not be tested.
 
 ---
-**Example**:
 
-**Q** Do we need to implement the ternary operator (cond ? A : B)?
+**Q** Do we need to implement the ternary operator (cond ? A : B)?<br>
 **A** Yes you could be tested on it.
