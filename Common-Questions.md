@@ -40,3 +40,8 @@
 
 **Q** Do I need to use an IR / how do I implement one?<br>
 **A** An IR is useful when you have multiple backends or frontends to avoid writing different AST generations or traversals. For example, if you are compiling from C to MIPS and X86, you can create an IR from your C AST and then traverse your IR in a "interpreter" fashion to create your assembly (where each node is primitive enough and has a generateMIPS() and a generateX86() function).
+
+---
+
+**Q** Do I need to optimise my compiler in any way, as for example optimising register allocation or optimising my AST?<br>
+**A** No, the compiler will only be marked on correctness. 
