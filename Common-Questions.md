@@ -45,3 +45,8 @@
 
 **Q** Do I need to optimise my compiler in any way, as for example optimising register allocation or optimising my AST?<br>
 **A** No, the compiler will only be marked on correctness. 
+
+---
+
+**Q** How do I know if my decimal number is a float or a double?<br>
+**A** Decimal numbers are all `doubles` by default. To indicate that a number is a `float` it will have a postfix `f` or `F`. As for example `float f = 1.0f;`. Floats will never have a decimal number without the `f` assigned to it as that will be considered as implicit casting (see above).
