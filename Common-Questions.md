@@ -50,3 +50,9 @@
 
 **Q** How do I know if a decimal number is a float or a double?<br>
 **A** Decimal numbers are all `doubles` by default. To indicate that a number is a `float` it will have a postfix `f` or `F`. As for example `float f = 1.0f;`. Floats will never have a decimal number without the `f` assigned to it as that will be considered as implicit casting (see above).
+
+---
+
+**Q** I am getting a `.cprestore` warning. Do I need to worry about it?<br>
+**A** No, it is most likely because you are using `JAL` to jump. It is only a warning, but if you want to get rid of it you can try using `JALR` instead.  
+
